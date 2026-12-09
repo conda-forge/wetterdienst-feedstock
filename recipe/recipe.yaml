@@ -1,6 +1,6 @@
 context:
   name: wetterdienst
-  version: "0.203.0"
+  version: "0.204.0"
 
 recipe:
   name: ${{ name|lower }}-split
@@ -8,7 +8,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 4194241e240da0f414b14fc5a898a776e9bfb268ea8b504d6fa528289b3c4ddf
+  sha256: 1e03c6d19a2be898687ed83695b700aaf51e55ed3847d053c7a6a206e60acc97
 
 
 build:
@@ -188,7 +188,7 @@ outputs:
         - ${{ pin_subpackage(name, exact=True) }}
         - h5netcdf >=1.7.3,<2
         - pandas >=2.2.2,<4
-        - sqlalchemy >=2,<3
+        - sqlalchemy >=2.1.10,<3
         - xarray >=2025.6.0,<2027
         - xlsxwriter >=3.0.9,<4
         - zarr >=3.1,<4
@@ -257,7 +257,8 @@ outputs:
         - python >=${{ python_min }}
         - ${{ pin_subpackage(name, exact=True) }}
         - wetterdienst-with-restapi
-        - fastmcp >=4.2.4,<5
+        - fastmcp >=4.2.7,<5
+        - authlib >=1.9.11,<2
         - pydantic >=2.14.2,<3
         - httpx2 >=2.12,<3
     tests:
@@ -281,7 +282,7 @@ outputs:
         - ${{ pin_subpackage(name, exact=True) }}
         - mysqlclient >=2,<3
         - pandas >=2.2.2,<4
-        - sqlalchemy >=2,<3
+        - sqlalchemy >=2.1.10,<3
     tests:
       - python:
           imports:
@@ -345,7 +346,7 @@ outputs:
         - pandas >=2.2.2,<4
         # psycopg[binary] needs nothing extra on conda-forge
         - psycopg >=3.0.2,<4
-        - sqlalchemy >=2,<3
+        - sqlalchemy >=2.1.10,<3
     tests:
       - python:
           imports:
