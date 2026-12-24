@@ -1,6 +1,6 @@
 context:
   name: wetterdienst
-  version: "0.207.0"
+  version: "0.208.0"
 
 recipe:
   name: ${{ name|lower }}-split
@@ -8,7 +8,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 5aed4e1fb13449b58cd66d039f8bea7ca629b01fe16c00499c8562af671f227c
+  sha256: a1b84e2ecc33cdad847ed0b0bcf1253025cce1d303907e1932ae2e23d684acb9
 
 
 build:
