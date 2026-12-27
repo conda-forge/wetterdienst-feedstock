@@ -214,7 +214,7 @@ outputs:
         - influxdb >=5.3.1,<6
         - influxdb-client >=1.18,<2
         - influxdb3-python >=0.3,<1
-        - msgpack-python >=1.2.1,<2
+        - msgpack-python >=1.2.4,<2
     tests:
       - python:
           imports:
@@ -257,8 +257,7 @@ outputs:
         - python >=${{ python_min }}
         - ${{ pin_subpackage(name, exact=True) }}
         - wetterdienst-with-restapi
-        - fastmcp >=4.2.7,<5
-        - authlib >=1.9.11,<2
+        - fastmcp >=4.2.11,<5
         - pydantic >=2.14.2,<3
         - httpx2 >=2.12,<3
     tests:
@@ -302,7 +301,7 @@ outputs:
       run:
         - python >=${{ python_min }}
         - ${{ pin_subpackage(name, exact=True) }}
-        - pypdf >=7.2.0,<8
+        - pypdf >=7.4.2,<8
     tests:
       - python:
           imports:
@@ -412,7 +411,7 @@ outputs:
         - python >=${{ python_min }}
         - ${{ pin_subpackage(name, exact=True) }}
         - fastapi >=0.163.2,<1
-        - starlette >=1.3.1,<2
+        - starlette >=1.11.1,<2
         - uvicorn-standard >=0.30,<1
     tests:
       - python:
