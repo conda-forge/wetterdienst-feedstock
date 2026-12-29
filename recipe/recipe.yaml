@@ -234,8 +234,6 @@ outputs:
       run:
         - python >=${{ python_min }}
         - ${{ pin_subpackage(name, exact=True) }}
-        - scipy >=1.14.1,<2
-        - shapely >=2.0.6,<3
         - utm >=0.8,<1
     tests:
       - python:
